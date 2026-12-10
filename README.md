@@ -24,6 +24,7 @@
 <h2 align="center">Statistics</h2>
 
 <p align="center">
+  <img height="170" src="https://raw.githubusercontent.com/amr3a/amr3a/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats">
   <img height="170" src="https://streak-stats.demolab.com?user=amr3a&background=0A192F&border=1D4ED8&ring=3B82F6&fire=60A5FA&currStreakNum=DBEAFE&currStreakLabel=60A5FA&sideNums=DBEAFE&sideLabels=93C5FD&dates=93C5FD&stroke=1D4ED8" alt="GitHub streak">
 </p>
 
