@@ -20,3 +20,27 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: "main"
           UTC_OFFSET: 3
+
+      - name: Recolor cards to navy theme
+        run: |
+          git pull --rebase origin main || true
+          sed -i \
+            -e 's/stroke="#1a1b27"/stroke="#1D4ED8"/gI' \
+            -e 's/#1a1b27/#0A192F/gI' \
+            -e 's/#38bdae/#DBEAFE/gI' \
+            -e 's/#bf91f3/#3B82F6/gI' \
+            -e 's/#70a5fd/#60A5FA/gI' \
+            profile-summary-card-output/tokyonight/*.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output
+          git diff --cached --quiet || (git commit -m "Recolor cards to navy theme" && git push)
+
+      - name: Generate contribution graph
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: |
+          python3 .github/scripts/contribution_graph.py
+          git add profile-summary-card-output
+          git diff --cached --quiet || (git commit -m "Update contribution graph" && git push)
