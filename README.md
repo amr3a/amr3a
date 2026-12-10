@@ -28,4 +28,8 @@
   <img height="170" src="https://streak-stats.demolab.com?user=amr3a&background=0A192F&border=1D4ED8&ring=3B82F6&fire=60A5FA&currStreakNum=DBEAFE&currStreakLabel=60A5FA&sideNums=DBEAFE&sideLabels=93C5FD&dates=93C5FD&stroke=1D4ED8" alt="GitHub streak">
 </p>
 
+<p align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/amr3a/amr3a/main/profile-summary-card-output/contribution-graph.svg" alt="Contribution graph">
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0A192F&height=100&section=footer" alt="">
